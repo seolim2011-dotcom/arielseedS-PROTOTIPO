@@ -1,7 +1,9 @@
 # Ari-el Seeds: proposta de redesign
 
 Esta é uma versão estática do site arielseeds.com (o original é feito em WordPress + Elementor + WooCommerce), com o checklist de ajustes já aplicado.
-Ela é só uma proposta e deve ficar fora do ar até a Ari-el Seeds aprovar.
+
+> **Protótipo não oficial.** Esta é uma proposta de redesign e não é o site oficial da Ari-el Seeds.
+> A marca, as fotos e os textos dos produtos pertencem à Ari-el Seeds. O site oficial é arielseeds.com.
 
 ## Onde editar cada coisa
 
